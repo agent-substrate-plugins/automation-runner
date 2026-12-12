@@ -1,0 +1,3 @@
+# automation-runner
+
+Central runner for `agent-substrate-plugins` GitHub PR automation. See [github-automation/docs/workflows.md](https://github.com/agent-substrate/github-automation/blob/main/docs/workflows.md).
