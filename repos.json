@@ -2,10 +2,7 @@
   "default": {
     "branches": "main"
   },
-  "exclude": [
-    "credprovider-aws-secrets-manager",
-    "credprovider-gcp-secret-manager",
-    "credprovider-token-exchange",
-    "objectstore-azure-blob"
-  ]
+  "enrolled": {
+    "repo-template": {}
+  }
 }
